@@ -1,0 +1,51 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Cyber Monday",
+   "linhas": [
+    "Promoção atrai gente."
+   ],
+   "destaque": "Atendimento é o que vende.",
+   "sub": "Hoje é Cyber Monday. E depois que o cliente chama?"
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O cenário",
+   "titulo": "Hoje o cliente compara.",
+   "corpo": "Ele chama várias lojas ao mesmo tempo. Tende a seguir com quem responde com clareza e sem demora."
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O ponto cego",
+   "titulo": "Desconto não resolve o que vem depois.",
+   "itens": [
+    "A mensagem chega e ninguém vê",
+    "O cliente pergunta e ouve silêncio",
+    "O pedido se perde entre o WhatsApp e a planilha"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Pra pensar",
+   "titulo": "Três perguntas pra você.",
+   "itens": [
+    "Quem responde quando o movimento sobe?",
+    "O que a equipe faz com muitas mensagens ao mesmo tempo?",
+    "Onde o pedido costuma travar?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Nosso jeito",
+   "titulo": "Não vendemos um sistema.",
+   "corpo": "Vendemos a solução para o problema. A gente entende a sua empresa, encontra onde o atendimento trava e desenha algo sob medida."
+  },
+  {
+   "tipo": "final",
+   "titulo": "Quer olhar o atendimento da sua empresa?",
+   "destaque": "Conta pra gente o desafio.",
+   "cta": "Fale com a gente"
+  }
+ ]
+}
