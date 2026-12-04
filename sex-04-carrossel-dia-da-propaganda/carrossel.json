@@ -1,0 +1,52 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Dia da Propaganda",
+   "linhas": [
+    "A propaganda faz",
+    "o cliente chegar."
+   ],
+   "destaque": "Quem faz ele ficar?",
+   "sub": "Hoje é o Dia Mundial da Propaganda."
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "A promessa",
+   "titulo": "Todo anúncio é uma promessa.",
+   "corpo": "Ele diz quem você é e o que a sua empresa faz. Depois que o cliente chega, ele espera ver isso na prática."
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O ponto cego",
+   "titulo": "É aqui que a promessa costuma quebrar.",
+   "itens": [
+    "O anúncio fala de atendimento ágil e a mensagem fica sem resposta",
+    "O post mostra organização e o pedido se perde no caminho",
+    "Cada pessoa da equipe responde de um jeito"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Pra pensar",
+   "titulo": "Três perguntas.",
+   "itens": [
+    "O que a sua propaganda promete hoje?",
+    "A sua equipe consegue entregar isso no dia a dia?",
+    "Onde essa entrega costuma falhar?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Nosso jeito",
+   "titulo": "Não vendemos um sistema.",
+   "corpo": "Vendemos a solução para o problema. A gente entende a sua empresa, olha onde a promessa e a rotina se separam e desenha algo sob medida."
+  },
+  {
+   "tipo": "final",
+   "titulo": "Quer alinhar o que a sua empresa promete com o que ela entrega?",
+   "destaque": "Conta pra gente o desafio.",
+   "cta": "Fale com a gente"
+  }
+ ]
+}
